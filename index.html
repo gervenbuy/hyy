@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>謝雅雲 ｜ 永續身心靈美學教育協會 創辦人</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://i.meee.com.tw/LCg6hN9.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-emerald: #065f46;
+            --brand-gold: #b2935b;
+            --bg-soft: #f8faf9;
+        }
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: var(--bg-soft);
+            color: #334155;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .serif {
+            font-family: 'Noto Serif TC', serif;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .profile-border {
+            border: 4px solid white;
+            box-shadow: 0 10px 25px -5px rgba(6, 95, 70, 0.2);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #065f46 0%, #064e3b 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-gradient:active {
+            transform: scale(0.96);
+        }
+        .role-item {
+            transition: all 0.3s ease;
+        }
+        .role-item:hover {
+            background-color: white;
+            transform: translateX(5px);
+        }
+        /* 載入動畫 */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        .delay-1 { animation-delay: 0.2s; opacity: 0; }
+        .delay-2 { animation-delay: 0.4s; opacity: 0; }
+        .delay-3 { animation-delay: 0.6s; opacity: 0; }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 sm:p-8">
+
+    <div class="max-w-md w-full animate-fade-in">
+        <!-- Main Card -->
+        <div class="relative overflow-hidden rounded-[2.5rem] shadow-2xl glass-card">
+            
+            <!-- Top Decoration -->
+            <div class="h-32 bg-emerald-900 relative">
+                <div class="absolute inset-0 opacity-20">
+                    <svg width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <pattern id="pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                            <path d="M0 40L40 0M-10 10L10 -10M30 50L50 30" stroke="white" stroke-width="1"/>
+                        </pattern>
+                        <rect width="100%" height="100%" fill="url(#pattern)"/>
+                    </svg>
+                </div>
+                <div class="absolute bottom-0 left-0 w-full h-16 bg-gradient-to-t from-white/80 to-transparent"></div>
+            </div>
+
+            <!-- Profile Info -->
+            <div class="px-8 pb-10 text-center relative">
+                <!-- Avatar -->
+                <div class="relative -mt-20 mb-6 inline-block">
+                    <img src="https://i.meee.com.tw/PVtfEnv.jpg" alt="謝雅雲" class="w-40 h-40 object-cover rounded-3xl profile-border mx-auto">
+                    <div class="absolute -bottom-2 -right-2 bg-emerald-500 text-white p-2 rounded-full shadow-lg border-4 border-white">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.64.304 1.25.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"></path></svg>
+                    </div>
+                </div>
+
+                <div class="animate-fade-in delay-1">
+                    <h1 class="text-3xl font-bold text-slate-800 mb-1 serif tracking-wider">謝雅雲</h1>
+                    <p class="text-emerald-700 font-semibold text-sm tracking-[0.2em] mb-6 uppercase">Hsieh Ya-Yun</p>
+                    
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8 px-4 font-light">
+                        「將永續理念融入身心美學，<br>為每一位追求全人健康的靈魂尋找平衡。」
+                    </p>
+                </div>
+
+                <!-- Primary Actions -->
+                <div class="grid grid-cols-2 gap-4 mb-10 animate-fade-in delay-2">
+                    <a href="https://lin.ee/dr703CJ" target="_blank" class="flex flex-col items-center p-4 rounded-3xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-colors">
+                        <div class="bg-[#06C755] text-white p-2 rounded-xl mb-2">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M21.001 3H3C1.895 3 1 3.895 1 5V17C1 18.105 1.895 19 3 19H8.333L10.166 21.521C10.534 22.01 11.232 22.189 11.815 21.92C12.398 21.652 12.778 21.046 12.778 20.385V19H21.001C22.106 19 23.001 18.105 23.001 17V5C23.001 3.895 22.106 3 21.001 3ZM8.118 14.18H6.21V9.82H8.118V14.18ZM12.398 14.18H10.49V9.82H12.398V14.18ZM16.678 14.18H14.77V9.82H16.678V14.18Z"/></svg>
+                        </div>
+                        <span class="text-xs font-bold tracking-widest">LINE 諮詢</span>
+                    </a>
+                    <button onclick="window.print()" class="flex flex-col items-center p-4 rounded-3xl bg-amber-50 text-amber-700 hover:bg-amber-100 transition-colors">
+                        <div class="bg-amber-600 text-white p-2 rounded-xl mb-2">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4"></path></svg>
+                        </div>
+                        <span class="text-xs font-bold tracking-widest">保存名片</span>
+                    </button>
+                </div>
+
+                <!-- Roles List -->
+                <div class="space-y-3 text-left animate-fade-in delay-3">
+                    <p class="text-[10px] text-slate-400 font-bold tracking-[0.2em] uppercase mb-2 pl-4">Professional Roles 專業背景</p>
+                    
+                    <div class="role-item p-4 rounded-2xl border border-slate-100 flex items-center group">
+                        <div class="w-2 h-2 bg-emerald-500 rounded-full mr-4 group-hover:scale-150 transition-transform"></div>
+                        <span class="text-sm font-medium text-slate-700">永續身心靈美學教育協會 理事長</span>
+                    </div>
+                    
+                    <div class="role-item p-4 rounded-2xl border border-slate-100 flex items-center group">
+                        <div class="w-2 h-2 bg-emerald-500 rounded-full mr-4 group-hover:scale-150 transition-transform"></div>
+                        <span class="text-sm font-medium text-slate-700">鴻元生技(股)公司 品牌行銷總監</span>
+                    </div>
+
+                    <div class="role-item p-4 rounded-2xl border border-slate-100 flex items-center group">
+                        <div class="w-2 h-2 bg-emerald-500 rounded-full mr-4 group-hover:scale-150 transition-transform"></div>
+                        <span class="text-sm font-medium text-slate-700">碧森妮精油品牌 創辦人</span>
+                    </div>
+
+                    <div class="role-item p-4 rounded-2xl border border-slate-100 flex items-center group">
+                        <div class="w-2 h-2 bg-emerald-500 rounded-full mr-4 group-hover:scale-150 transition-transform"></div>
+                        <span class="text-sm font-medium text-slate-700">采卉森Botava SPA 執行長</span>
+                    </div>
+                </div>
+
+                <!-- Website Link -->
+                <div class="mt-10 animate-fade-in delay-3">
+                    <a href="#" target="_blank" class="block w-full btn-gradient text-white font-bold py-4 rounded-2xl shadow-xl tracking-[0.3em] hover:brightness-110">
+                        造訪協會官方網站
+                    </a>
+                </div>
+            </div>
+
+            <!-- Footer Logo -->
+            <div class="bg-slate-50/50 py-6 border-t border-white/50 text-center">
+                <img src="https://i.meee.com.tw/LCg6hN9.png" alt="Logo" class="h-8 mx-auto opacity-60 grayscale hover:grayscale-0 transition-all">
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <p class="text-center text-[10px] text-slate-400 mt-6 tracking-widest uppercase">
+            © 2026 Sustainable Aesthetics Education Association
+        </p>
+    </div>
+
+    <script>
+        // 禁止長按圖片
+        window.oncontextmenu = function(event) {
+            if (event.target.tagName == 'IMG') {
+                return false;
+            }
+        };
+    </script>
+</body>
+</html>
